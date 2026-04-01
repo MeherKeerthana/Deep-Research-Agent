@@ -1,0 +1,23 @@
+# streamlit
+# langchain
+# langchain-community
+# langchain-nvidia-ai-endpoints
+# duckduckgo-search
+# beautifulsoup4
+# requests
+# reportlab
+# python-dotenv
+# tiktoken
+streamlit
+langchain
+langgraph
+langchain-nvidia-ai-endpoints
+beautifulsoup4
+requests
+python-dotenv
+reportlab
+tavily-python
+sentence-transformers
+scikit-learn
+faiss-cpu
+torch

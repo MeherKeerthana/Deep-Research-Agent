@@ -1,0 +1,21 @@
+{
+  "dependencies": [
+    "langchain",
+    "requests",
+    "streamlit",
+    "langgraph",
+    "langchain_nvidia_ai_endpoints",
+    "beautifulsoup4",
+    "python-dotenv",
+    "reportlab",
+    "duckduckgo-search",
+    "sentence-transformers",
+    "scikit-learn",
+    "faiss-cpu",
+    "torch"
+  ],
+  "graphs": {
+    "research-agent": "./research_graph.py:graph"
+  },
+  "env": ".env"
+}
